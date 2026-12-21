@@ -55,7 +55,7 @@ CREATE TABLE bronze.arc_payment_info (
     payment_sequential   INT,
     payment_type         VARCHAR(50),
     payment_installments INT,
-    payment_value        DECIMAL(10, 2), -- Maintains exact financial accuracy
+    payment_value        DECIMAL(10, 2),
     dwn_create_date      DATETIME2 DEFAULT GETDATE()
 );
 IF OBJECT ID('bronze.arc_ord_rvew_info' , 'U') IS NOT NULL
